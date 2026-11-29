@@ -6,7 +6,7 @@
 |---|---|
 | 轮式 STM32 | [固件源码](https://github.com/Nirvana110230/culvert-wheel-firmware) · [正式制品、SHA256 与现场交接](https://github.com/Nirvana110230/culvert-wheel-firmware/releases/tag/wheel-rc-20261124-53c7df15b82d) |
 | Orange Pi 建图 | [FAST-LIVO2 正式 B1、A/B0 历史版本](https://github.com/Nirvana110230/culvert-fast-livo2) |
-| 自主导航 | [离线定位、适配器与构建说明](https://github.com/Nirvana110230/culvert-navigation) |
+| 自主导航 | [R3 跨访次定位、运行与轨迹检查](https://github.com/Nirvana110230/culvert-navigation/tree/ba1eccbf9cc09fd70260e8e62495a5a87e1b0c5f/docs/R3_2026-11-29) |
 | 摄像覆盖 | [V1.3.0 离线网页、默认参数与模块源码](tools/camera-coverage/README.md) |
 
 ## 查找研发过程

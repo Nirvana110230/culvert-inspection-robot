@@ -1,4 +1,4 @@
-as_of: '2026-11-27'
+as_of: '2026-11-29'
 integration: culvert-inspection-robot
 visibility: public  # integration repository
 owner: Nirvana110230
@@ -67,13 +67,34 @@ components:
     resolved_sha256: 92c6a9b4d22e5b26873d43b62e3915d1e33dcc42fac0fdb5ede9250eb791bd2d
     near_filter_m: 0.5
     validation: ARM64 Release，手持包一次 1× 回放，map_gravity 归档
+  r3_localization_frontend:
+    branch: codex/corridor-z-geometry
+    source_commit: f6d0792e9aeb5e3825b916451918ac56cba9f1cb
+    source_tree: d1325bfb3378d8dd5b68338fc6f262a752a64b22
+    algorithm_commit: 59c47ee53aa931bd7766ae0c9045ae8e48083969
+    field_elf_sha256: 9e9fc891dcef46c6859e215467fb1ad9620a7f215a6991e60e9b9eef22fe0bcd
+    role: 本次连续局部运动与同刻去畸变扫描
 - repository: culvert-navigation
   remote: https://github.com/Nirvana110230/culvert-navigation.git
-  branch: main
-  commit: 8ce82600a7136c3dae08c9174a913b20a1f679f6
-  tree: c17843a341c3a786882fee15d1a5139b214feb7d
-  tag: g3-nav-r1-r2-20261126
-  files: 185
+  branch: codex/r3-cross-visit
+  commit: ba1eccbf9cc09fd70260e8e62495a5a87e1b0c5f
+  tree: 13ba2a8988e00679185f116ee724a3d5419c5231
+  tag: r3-localization-20261129
+  files: 382
+  r1_r2:
+    tag: g3-nav-r1-r2-20261126
+    commit: 8ce82600a7136c3dae08c9174a913b20a1f679f6
+  r3:
+    localization_package_version: 0.3.0
+    source_commit: 5ad72f62f9e79bfde7fd40ed8b75ec564a458fe5
+    adapter_elf_sha256: e13a2c2699f12cf0c15144d67a779b657424e8fd01da938c923562be8a521171
+    worker_elf_sha256: 912f30512f2d6ebea6febd13583a5d37982b85e1b91cb5a9b28d9b60a9da8cad
+    decision_module_sha256: f9d26e21c5344ae37b21cb0187d1f695bf45ef66a8acd4aa4da2654c9b1cff29
+    map_id: corridor03_structure_C
+    map_version: R3-20261129-v1
+    map_sha256: fd40af24e478a4897cca398bb824c555cff79df2557f63dc39dae36634a25fc4
+    phase_gate: CONDITIONAL GO
+    navigation_permit: false
   g2_baseline:
     tag: g2-r2-offline-20261126
     commit: 1308f8b302ec9548aa0079ac8a4c76c1f39f3ba6

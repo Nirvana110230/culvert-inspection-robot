@@ -1,5 +1,13 @@
 # 工程恢复
 
+## R3 集成分支
+
+总仓分支 `codex/r3-localization-integration` 的组件锁指向本次导航交付。下方恢复工具检出导航 R3，同时按整车正式锁检出 FAST-LIVO2 B1。要取得 R3 所用的前端源码，在该 FAST-LIVO2 检出中再执行以下命令。第二个目录包含候选源码；板端已装 ELF 和冻结先验可按组件锁中的 SHA256 对应。[板端回放与资产说明](https://github.com/Nirvana110230/culvert-navigation/tree/ba1eccbf9cc09fd70260e8e62495a5a87e1b0c5f/docs/R3_2026-11-29)
+
+```bash
+git worktree add --detach ../candidate_z_20261128 f6d0792e9aeb5e3825b916451918ac56cba9f1cb
+```
+
 从 GitHub 新克隆总仓后，先读取 COMPONENT_VERSION_MANIFEST.yml。已认证的 Git 客户端可运行 `python tools/checkout_components.py ../locked-components`，在新目录取得三个固定版本。脚本依赖 PyYAML。固件发布制品从 wheel 仓对应 GitHub Release 下载，以 SHA256SUMS.txt 核对。研发会话的脱敏正文和索引随总仓检出，见 [历史目录](knowledge/history/)。
 
 ## G2 原始现场恢复
