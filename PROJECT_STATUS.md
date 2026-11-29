@@ -1,6 +1,6 @@
 # 项目状态 · 2026-11-29
 
-2026-11-29，FAST-LIVO2 第一、二轮走廊实验完成归档及板端清理。NVMe 实测回收 107.67 GiB，可用 140.63 GiB。第三轮、正式 B1、两个候选及自主导航工作区通过清理后检查。用户确认完整归档已上传百度网盘长期保存，云端独立 SHA256 下载复核按用户决定取消。Windows 临时目录待清理。归档与恢复方式见[组件仓记录](https://github.com/Nirvana110230/culvert-fast-livo2/blob/10cf387a02e22002fb47d72c81e4fceffc31d349/docs/experiments/2026-11-29/nvme-archive.md)。
+2026-11-29，FAST-LIVO2 第一、二轮走廊实验完成归档及板端清理。NVMe 实测回收 107.67 GiB，可用 140.63 GiB。第三轮、正式 B1、两个候选及自主导航工作区通过清理后检查。用户确认完整归档已上传百度网盘长期保存，云端独立 SHA256 下载复核按用户决定取消。Windows 两处临时目录已清理，E 盘可用空间净增 116.10 GiB，当前可用 190.78 GiB。历史数据归档及存储回收已结项。归档与恢复方式见[组件仓记录](https://github.com/Nirvana110230/culvert-fast-livo2/blob/26c17d33a5f79d8bfc5f9069a0f0ee12bcf4d3be/docs/experiments/2026-11-29/nvme-archive.md)。
 
 | 对象 | 已确认 | 尚待验证或实施 |
 |---|---|---|
