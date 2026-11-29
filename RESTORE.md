@@ -8,6 +8,8 @@
 git worktree add --detach ../candidate_z_20261128 f6d0792e9aeb5e3825b916451918ac56cba9f1cb
 ```
 
+R4 首次独立复访沿用本轮已验证的测量时钟链。现场从静止开始记录雷达、IMU、相机与人工控制点事件，保存原 Bag。回放时由播放器发布来自同一传感器测量时间轴的 `/clock`，定位节点使用 `use_sim_time=true`。若在采集同时查看地图定位，须先把同一测量时轴提供给隔离域的定位节点，并在停车条件下复核时间单调、扫描年龄、断流与时钟恢复；主机 Unix 墙钟与历史雷达测量戳属于不同时间基准。
+
 从 GitHub 新克隆总仓后，先读取 COMPONENT_VERSION_MANIFEST.yml。已认证的 Git 客户端可运行 `python tools/checkout_components.py ../locked-components`，在新目录取得三个固定版本。脚本依赖 PyYAML。固件发布制品从 wheel 仓对应 GitHub Release 下载，以 SHA256SUMS.txt 核对。研发会话的脱敏正文和索引随总仓检出，见 [历史目录](knowledge/history/)。
 
 ## G2 原始现场恢复
