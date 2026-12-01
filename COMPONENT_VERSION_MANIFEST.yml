@@ -84,3 +84,16 @@ components:
   r2_worker_sha256: 912f30512f2d6ebea6febd13583a5d37982b85e1b91cb5a9b28d9b60a9da8cad
   small_gicp_upstream_commit: fa0cfc983417c044b6036f71dfa448038bb9c820
   small_gicp_upstream_tree: ddfae80300c3fa21fd761ebacc7b8e36659f8aa4
+field_candidate_20261201:
+  platform: Orange Pi 5 Ultra
+  frontend_repository: culvert-fast-livo2
+  frontend_commit: 076411d4aae7a640e225b3b59b3da32dc0255d14
+  frontend_elf_sha256: bfa5d83f765c2319e85bdc69b905654a0e9f9fdd964ad6b363b593f1498a5ce5
+  navigation_repository: culvert-navigation
+  field_branch: codex/p1-r34-field-20261201
+  field_commit: 17b74e47542dae0188f7387aa4ae93c2f237fb53
+  r34_full_replay_commit: 1b6af267f66082b55410dfa90fae1bed8e3c3093
+  prior: corridor03_structure_C
+  prior_sha256: fd40af24e478a4897cca398bb824c555cff79df2557f63dc39dae36634a25fc4
+  navigation_permit: false
+  sensor_field_check: pending
