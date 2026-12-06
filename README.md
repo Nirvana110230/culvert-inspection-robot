@@ -1,5 +1,12 @@
 # 涵洞巡检机器人
 
+## 当前技术路线与验收范围
+
+第三代采用 FAST-LIO2 Culvert V1.0 RC1、Localization Lite 固定先验定位和固定路线导航候选。建图前端与定位候选已在 ARM64 历史输入验证。长直退化、公开隧道精度与虚拟长任务首支洞仍有失败记录。当前运动许可为 NO-GO，新增 Nav2 开发暂停。
+
+第二代仍按 [FAST-LIVO2 Culvert V1.0](https://github.com/Nirvana110230/culvert-fast-livo2/releases/tag/v1.0.0) 和 [GICP Localization V1.0](https://github.com/Nirvana110230/culvert-navigation/releases/tag/v1.0.0) 保留冻结回退。旧集成记录按各自实验日期解释。
+
+
 总仓管理整车需求、轮式与履带平台、跨组件版本和研发记录。轮式底盘用于建图验证与毕业设计，履带底盘承担最终项目交付。各专项从自己的正式仓维护源码，组件组合以本仓记录的完整提交 SHA 为准。[项目状态](PROJECT_STATUS.md) · [组件版本锁](COMPONENT_VERSION_MANIFEST.yml) · [专项维护位置与授权](AGENTS.md)
 
 | 专项 | 工程入口 |
